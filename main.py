@@ -4,3 +4,4 @@
 Prints exactly one line — the entry — and nothing else.
 """
 print('Doomscrolling')
+# Output: exactly one word. Keep the print as the only output statement.
